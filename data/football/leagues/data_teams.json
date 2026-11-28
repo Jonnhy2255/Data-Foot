@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-11-28T03:18:48.906507",
+  "scraped_at": "2026-11-28T15:26:17.254960",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -16,7 +16,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-11-28T03:17:01.637787",
+      "scraped_at": "2026-11-28T15:24:07.917636",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -2753,7 +2753,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-11-28T03:17:07.615750",
+      "scraped_at": "2026-11-28T15:24:13.619334",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -5471,7 +5471,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-11-28T03:17:13.509810",
+      "scraped_at": "2026-11-28T15:24:19.402857",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -8352,7 +8352,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 42,
-      "scraped_at": "2026-11-28T03:17:19.155443",
+      "scraped_at": "2026-11-28T15:24:29.962580",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -8389,7 +8389,7 @@
               "home_or_away": "away",
               "date": "Sat, Nov 28",
               "competition": "English Premier League",
-              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879226/brentford-manchester-united",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879226",
               "game_id": "401879226"
             },
             "match_id": "401879237",
@@ -10846,7 +10846,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-11-28T03:17:24.880545",
+      "scraped_at": "2026-11-28T15:24:36.165626",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -13671,7 +13671,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-11-28T03:17:30.615235",
+      "scraped_at": "2026-11-28T15:24:41.645264",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -13693,9 +13693,9 @@
             "penalty_winner": null,
             "team_result": "D",
             "odds": {
-              "home": 2.45,
-              "away": 2.85,
-              "draw": 3.45
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -16188,7 +16188,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 41,
-      "scraped_at": "2026-11-28T03:17:36.197345",
+      "scraped_at": "2026-11-28T15:24:51.817448",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -16225,7 +16225,7 @@
               "home_or_away": "away",
               "date": "Sat, Nov 28",
               "competition": "English Premier League",
-              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-leeds-united",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879227",
               "game_id": "401879227"
             },
             "match_id": "401879235",
@@ -18040,7 +18040,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-11-28T03:17:41.982922",
+      "scraped_at": "2026-11-28T15:24:57.945631",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -20814,7 +20814,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 43,
-      "scraped_at": "2026-11-28T03:17:47.589200",
+      "scraped_at": "2026-11-28T15:25:03.598553",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -23414,7 +23414,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 43,
-      "scraped_at": "2026-11-28T03:17:53.096387",
+      "scraped_at": "2026-11-28T15:25:09.191405",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -26063,7 +26063,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 41,
-      "scraped_at": "2026-11-28T03:17:58.707948",
+      "scraped_at": "2026-11-28T15:25:14.867787",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -27875,7 +27875,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 41,
-      "scraped_at": "2026-11-28T03:18:04.209676",
+      "scraped_at": "2026-11-28T15:25:20.546177",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -30420,7 +30420,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-11-28T03:18:09.628938",
+      "scraped_at": "2026-11-28T15:25:31.413492",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -30457,7 +30457,7 @@
               "home_or_away": "home",
               "date": "Sat, Nov 28",
               "competition": "English Premier League",
-              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879227/coventry-city-leeds-united",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879227",
               "game_id": "401879227"
             },
             "match_id": "401879236",
@@ -32441,7 +32441,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-11-28T03:18:15.411498",
+      "scraped_at": "2026-11-28T15:25:37.701412",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -35175,7 +35175,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-11-28T03:18:20.940722",
+      "scraped_at": "2026-11-28T15:25:43.555270",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -37893,7 +37893,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-11-28T03:18:26.452388",
+      "scraped_at": "2026-11-28T15:25:54.286656",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -37930,7 +37930,7 @@
               "home_or_away": "home",
               "date": "Sat, Nov 28",
               "competition": "English Premier League",
-              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879226/brentford-manchester-united",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879226",
               "game_id": "401879226"
             },
             "match_id": "401915373",
@@ -40675,7 +40675,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-11-28T03:18:32.006218",
+      "scraped_at": "2026-11-28T15:26:00.255837",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -43445,7 +43445,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 41,
-      "scraped_at": "2026-11-28T03:18:37.638895",
+      "scraped_at": "2026-11-28T15:26:05.895345",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -43467,9 +43467,9 @@
             "penalty_winner": null,
             "team_result": "V",
             "odds": {
-              "home": 2.45,
-              "away": 2.85,
-              "draw": 3.45
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -45950,7 +45950,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-11-28T03:18:43.323547",
+      "scraped_at": "2026-11-28T15:26:11.506681",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -48099,7 +48099,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-11-28T03:18:48.906390",
+      "scraped_at": "2026-11-28T15:26:17.254835",
       "matches_by_season": {
         "2026/2027": [
           {
