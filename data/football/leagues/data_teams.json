@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-01T15:21:18.286858",
+  "scraped_at": "2026-12-02T15:08:00.146855",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -16,7 +16,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-01T15:19:31.179198",
+      "scraped_at": "2026-12-02T15:05:51.331166",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -2793,7 +2793,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-01T15:19:36.538170",
+      "scraped_at": "2026-12-02T15:05:58.159666",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -5551,7 +5551,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-01T15:19:42.083412",
+      "scraped_at": "2026-12-02T15:06:05.174903",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -8472,7 +8472,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 43,
-      "scraped_at": "2026-12-01T15:19:47.781243",
+      "scraped_at": "2026-12-02T15:06:11.730383",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -11006,7 +11006,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-01T15:19:53.256537",
+      "scraped_at": "2026-12-02T15:06:18.339589",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -13871,7 +13871,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-01T15:19:58.627130",
+      "scraped_at": "2026-12-02T15:06:25.033364",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -16387,10 +16387,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 42,
-      "scraped_at": "2026-12-01T15:20:04.156975",
+      "total_matches": 43,
+      "scraped_at": "2026-12-02T15:06:31.624370",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-01",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Coventry City",
+            "home_team_id": "388",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+            "home_score": 2,
+            "away_team": "Ipswich Town",
+            "away_team_id": "373",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 2.35,
+              "away": 3.0,
+              "draw": 3.5
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Manchester United",
+              "opponent_id": "360",
+              "home_or_away": "away",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united",
+              "game_id": "401879210"
+            },
+            "match_id": "401879221",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city"
+          },
           {
             "date": "2026-11-28",
             "season": "2026/2027",
@@ -16423,7 +16463,7 @@
               "opponent": "Ipswich Town",
               "opponent_id": "373",
               "home_or_away": "home",
-              "date": "Tue, Dec 1",
+              "date": "2026-12-01",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city",
               "game_id": "401879221"
@@ -18280,7 +18320,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-01T15:20:10.011760",
+      "scraped_at": "2026-12-02T15:06:38.369933",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -21094,7 +21134,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-01T15:20:15.702613",
+      "scraped_at": "2026-12-02T15:06:45.150648",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -23734,7 +23774,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-01T15:20:21.465053",
+      "scraped_at": "2026-12-02T15:06:51.854163",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -26423,7 +26463,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 42,
-      "scraped_at": "2026-12-01T15:20:27.220470",
+      "scraped_at": "2026-12-02T15:06:58.744386",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -28274,10 +28314,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 42,
-      "scraped_at": "2026-12-01T15:20:33.249535",
+      "total_matches": 43,
+      "scraped_at": "2026-12-02T15:07:05.482427",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-01",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Coventry City",
+            "home_team_id": "388",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+            "home_score": 2,
+            "away_team": "Ipswich Town",
+            "away_team_id": "373",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 2.35,
+              "away": 3.0,
+              "draw": 3.5
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Leeds United",
+              "opponent_id": "357",
+              "home_or_away": "away",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879211/ipswich-town-leeds-united",
+              "game_id": "401879211"
+            },
+            "match_id": "401879221",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city"
+          },
           {
             "date": "2026-11-28",
             "season": "2026/2027",
@@ -28310,7 +28390,7 @@
               "opponent": "Coventry City",
               "opponent_id": "388",
               "home_or_away": "away",
-              "date": "Tue, Dec 1",
+              "date": "2026-12-01",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city",
               "game_id": "401879221"
@@ -30860,7 +30940,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-01T15:20:38.929555",
+      "scraped_at": "2026-12-02T15:07:12.407261",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -32921,7 +33001,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 51,
-      "scraped_at": "2026-12-01T15:20:44.568720",
+      "scraped_at": "2026-12-02T15:07:18.893783",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -35695,7 +35775,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-01T15:20:50.718598",
+      "scraped_at": "2026-12-02T15:07:25.652682",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -38453,7 +38533,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-01T15:20:56.323240",
+      "scraped_at": "2026-12-02T15:07:33.061914",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -41275,7 +41355,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-01T15:21:01.804654",
+      "scraped_at": "2026-12-02T15:07:40.046614",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -44085,7 +44165,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 41,
-      "scraped_at": "2026-12-01T15:21:07.342547",
+      "scraped_at": "2026-12-02T15:07:46.832623",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -46590,7 +46670,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-01T15:21:12.782243",
+      "scraped_at": "2026-12-02T15:07:53.776691",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -48779,7 +48859,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-01T15:21:18.286731",
+      "scraped_at": "2026-12-02T15:08:00.146680",
       "matches_by_season": {
         "2026/2027": [
           {
