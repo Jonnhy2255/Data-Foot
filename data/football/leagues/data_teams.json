@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-02T15:08:00.146855",
+  "scraped_at": "2026-12-03T17:21:51.591604",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -15,10 +15,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 47,
-      "scraped_at": "2026-12-02T15:05:51.331166",
+      "total_matches": 48,
+      "scraped_at": "2026-12-03T17:19:59.704579",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "AFC Bournemouth",
+            "home_team_id": "349",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+            "home_score": 0,
+            "away_team": "Brighton Hove Albion",
+            "away_team_id": "331",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "N",
+            "odds": {
+              "home": 2.45,
+              "away": 2.85,
+              "draw": 3.45
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Hull City",
+              "opponent_id": "306",
+              "home_or_away": "home",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879216/hull-city-afc-bournemouth",
+              "game_id": "401879216"
+            },
+            "match_id": "401879223",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -51,7 +91,7 @@
               "opponent": "Brighton Hove Albion",
               "opponent_id": "331",
               "home_or_away": "home",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth",
               "game_id": "401879223"
@@ -2792,10 +2832,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 50,
-      "scraped_at": "2026-12-02T15:05:58.159666",
+      "total_matches": 51,
+      "scraped_at": "2026-12-03T17:20:05.476491",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Brentford",
+            "home_team_id": "337",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+            "home_score": 1,
+            "away_team": "Arsenal",
+            "away_team_id": "359",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "N",
+            "odds": {
+              "home": 3.65,
+              "away": 2.0,
+              "draw": 3.6
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Tottenham Hotspur",
+              "opponent_id": "367",
+              "home_or_away": "away",
+              "date": "Sun, Dec 6",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879209/arsenal-tottenham-hotspur",
+              "game_id": "401879209"
+            },
+            "match_id": "401878750",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -2828,7 +2908,7 @@
               "opponent": "Brentford",
               "opponent_id": "337",
               "home_or_away": "away",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford",
               "game_id": "401878750"
@@ -5550,10 +5630,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 49,
-      "scraped_at": "2026-12-02T15:06:05.174903",
+      "total_matches": 50,
+      "scraped_at": "2026-12-03T17:20:11.819673",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Aston Villa",
+            "home_team_id": "362",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+            "home_score": 2,
+            "away_team": "Everton",
+            "away_team_id": "368",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 1.87,
+              "away": 4.0,
+              "draw": 3.8
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Crystal Palace",
+              "opponent_id": "384",
+              "home_or_away": "home",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879215/crystal-palace-aston-villa",
+              "game_id": "401879215"
+            },
+            "match_id": "401878751",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa"
+          },
           {
             "date": "2026-11-28",
             "season": "2026/2027",
@@ -5586,7 +5706,7 @@
               "opponent": "Everton",
               "opponent_id": "368",
               "home_or_away": "home",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa",
               "game_id": "401878751"
@@ -8471,10 +8591,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 43,
-      "scraped_at": "2026-12-02T15:06:11.730383",
+      "total_matches": 44,
+      "scraped_at": "2026-12-03T17:20:17.664825",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Brentford",
+            "home_team_id": "337",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+            "home_score": 1,
+            "away_team": "Arsenal",
+            "away_team_id": "359",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "N",
+            "odds": {
+              "home": 3.65,
+              "away": 2.0,
+              "draw": 3.6
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Manchester City",
+              "opponent_id": "382",
+              "home_or_away": "home",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879214/manchester-city-brentford",
+              "game_id": "401879214"
+            },
+            "match_id": "401878750",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford"
+          },
           {
             "date": "2026-11-28",
             "season": "2026/2027",
@@ -8507,7 +8667,7 @@
               "opponent": "Arsenal",
               "opponent_id": "359",
               "home_or_away": "home",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford",
               "game_id": "401878750"
@@ -11005,10 +11165,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 49,
-      "scraped_at": "2026-12-02T15:06:18.339589",
+      "total_matches": 50,
+      "scraped_at": "2026-12-03T17:20:23.863956",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "AFC Bournemouth",
+            "home_team_id": "349",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+            "home_score": 0,
+            "away_team": "Brighton Hove Albion",
+            "away_team_id": "331",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "N",
+            "odds": {
+              "home": 2.45,
+              "away": 2.85,
+              "draw": 3.45
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Nottingham Forest",
+              "opponent_id": "393",
+              "home_or_away": "away",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878747/brighton-hove-albion-nottingham-forest",
+              "game_id": "401878747"
+            },
+            "match_id": "401879223",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -11041,7 +11241,7 @@
               "opponent": "AFC Bournemouth",
               "opponent_id": "349",
               "home_or_away": "away",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth",
               "game_id": "401879223"
@@ -13870,10 +14070,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 45,
-      "scraped_at": "2026-12-02T15:06:25.033364",
+      "total_matches": 46,
+      "scraped_at": "2026-12-03T17:20:29.744788",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Chelsea",
+            "home_team_id": "363",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+            "home_score": 2,
+            "away_team": "Crystal Palace",
+            "away_team_id": "384",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 1.67,
+              "away": 4.7,
+              "draw": 4.2
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Liverpool",
+              "opponent_id": "364",
+              "home_or_away": "home",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea",
+              "game_id": "401879213"
+            },
+            "match_id": "401879222",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea"
+          },
           {
             "date": "2026-11-27",
             "season": "2026/2027",
@@ -13906,7 +14146,7 @@
               "opponent": "Crystal Palace",
               "opponent_id": "384",
               "home_or_away": "home",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
               "game_id": "401879222"
@@ -16388,7 +16628,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 43,
-      "scraped_at": "2026-12-02T15:06:31.624370",
+      "scraped_at": "2026-12-03T17:20:35.652762",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -16410,9 +16650,9 @@
             "penalty_winner": null,
             "team_result": "V",
             "odds": {
-              "home": 2.35,
-              "away": 3.0,
-              "draw": 3.5
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -18319,10 +18559,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 50,
-      "scraped_at": "2026-12-02T15:06:38.369933",
+      "total_matches": 51,
+      "scraped_at": "2026-12-03T17:20:41.352846",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Chelsea",
+            "home_team_id": "363",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+            "home_score": 2,
+            "away_team": "Crystal Palace",
+            "away_team_id": "384",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 1.67,
+              "away": 4.7,
+              "draw": 4.2
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Aston Villa",
+              "opponent_id": "362",
+              "home_or_away": "away",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879215/crystal-palace-aston-villa",
+              "game_id": "401879215"
+            },
+            "match_id": "401879222",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -18355,7 +18635,7 @@
               "opponent": "Chelsea",
               "opponent_id": "363",
               "home_or_away": "away",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
               "game_id": "401879222"
@@ -21133,10 +21413,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 44,
-      "scraped_at": "2026-12-02T15:06:45.150648",
+      "total_matches": 45,
+      "scraped_at": "2026-12-03T17:20:47.229344",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Aston Villa",
+            "home_team_id": "362",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+            "home_score": 2,
+            "away_team": "Everton",
+            "away_team_id": "368",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 1.87,
+              "away": 4.0,
+              "draw": 3.8
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Fulham",
+              "opponent_id": "370",
+              "home_or_away": "home",
+              "date": "Sun, Dec 6",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879212/fulham-everton",
+              "game_id": "401879212"
+            },
+            "match_id": "401878751",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -21169,7 +21489,7 @@
               "opponent": "Aston Villa",
               "opponent_id": "362",
               "home_or_away": "away",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa",
               "game_id": "401878751"
@@ -23774,7 +24094,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-02T15:06:51.854163",
+      "scraped_at": "2026-12-03T17:20:53.360315",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -26462,10 +26782,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 42,
-      "scraped_at": "2026-12-02T15:06:58.744386",
+      "total_matches": 43,
+      "scraped_at": "2026-12-03T17:20:59.107438",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Hull City",
+            "home_team_id": "306",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+            "home_score": 1,
+            "away_team": "Nottingham Forest",
+            "away_team_id": "393",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "N",
+            "odds": {
+              "home": 4.4,
+              "away": 1.8,
+              "draw": 3.7
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "AFC Bournemouth",
+              "opponent_id": "349",
+              "home_or_away": "away",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879216/hull-city-afc-bournemouth",
+              "game_id": "401879216"
+            },
+            "match_id": "401879220",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -26498,7 +26858,7 @@
               "opponent": "Nottingham Forest",
               "opponent_id": "393",
               "home_or_away": "home",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city",
               "game_id": "401879220"
@@ -28315,7 +28675,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 43,
-      "scraped_at": "2026-12-02T15:07:05.482427",
+      "scraped_at": "2026-12-03T17:21:04.998670",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -28337,9 +28697,9 @@
             "penalty_winner": null,
             "team_result": "D",
             "odds": {
-              "home": 2.35,
-              "away": 3.0,
-              "draw": 3.5
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -30939,10 +31299,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 46,
-      "scraped_at": "2026-12-02T15:07:12.407261",
+      "total_matches": 47,
+      "scraped_at": "2026-12-03T17:21:10.624298",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Manchester City",
+            "home_team_id": "382",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+            "home_score": 2,
+            "away_team": "Leeds United",
+            "away_team_id": "357",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 1.56,
+              "away": 5.75,
+              "draw": 4.4
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Ipswich Town",
+              "opponent_id": "373",
+              "home_or_away": "home",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879211/ipswich-town-leeds-united",
+              "game_id": "401879211"
+            },
+            "match_id": "401879218",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city"
+          },
           {
             "date": "2026-11-28",
             "season": "2026/2027",
@@ -30975,7 +31375,7 @@
               "opponent": "Manchester City",
               "opponent_id": "382",
               "home_or_away": "away",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city",
               "game_id": "401879218"
@@ -33000,10 +33400,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 51,
-      "scraped_at": "2026-12-02T15:07:18.893783",
+      "total_matches": 52,
+      "scraped_at": "2026-12-03T17:21:16.402932",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Liverpool",
+            "home_team_id": "364",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+            "home_score": 2,
+            "away_team": "Sunderland",
+            "away_team_id": "366",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 1.31,
+              "away": 9.5,
+              "draw": 5.5
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Chelsea",
+              "opponent_id": "363",
+              "home_or_away": "away",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879213/liverpool-chelsea",
+              "game_id": "401879213"
+            },
+            "match_id": "401879219",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -33036,7 +33476,7 @@
               "opponent": "Sunderland",
               "opponent_id": "366",
               "home_or_away": "home",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool",
               "game_id": "401879219"
@@ -35774,10 +36214,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 48,
-      "scraped_at": "2026-12-02T15:07:25.652682",
+      "total_matches": 49,
+      "scraped_at": "2026-12-03T17:21:22.031193",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Manchester City",
+            "home_team_id": "382",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+            "home_score": 2,
+            "away_team": "Leeds United",
+            "away_team_id": "357",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 1.56,
+              "away": 5.75,
+              "draw": 4.4
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Brentford",
+              "opponent_id": "337",
+              "home_or_away": "away",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879214/manchester-city-brentford",
+              "game_id": "401879214"
+            },
+            "match_id": "401879218",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -35810,7 +36290,7 @@
               "opponent": "Leeds United",
               "opponent_id": "357",
               "home_or_away": "home",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city",
               "game_id": "401879218"
@@ -38532,10 +39012,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 50,
-      "scraped_at": "2026-12-02T15:07:33.061914",
+      "total_matches": 51,
+      "scraped_at": "2026-12-03T17:21:27.070337",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Newcastle United",
+            "home_team_id": "361",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+            "home_score": 2,
+            "away_team": "Manchester United",
+            "away_team_id": "360",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 2.4,
+              "away": 2.75,
+              "draw": 3.75
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Coventry City",
+              "opponent_id": "388",
+              "home_or_away": "home",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879210/coventry-city-manchester-united",
+              "game_id": "401879210"
+            },
+            "match_id": "401879217",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-united"
+          },
           {
             "date": "2026-11-28",
             "season": "2026/2027",
@@ -38568,7 +39088,7 @@
               "opponent": "Newcastle United",
               "opponent_id": "361",
               "home_or_away": "away",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-united",
               "game_id": "401879217"
@@ -41354,10 +41874,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 46,
-      "scraped_at": "2026-12-02T15:07:40.046614",
+      "total_matches": 47,
+      "scraped_at": "2026-12-03T17:21:33.533790",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Newcastle United",
+            "home_team_id": "361",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+            "home_score": 2,
+            "away_team": "Manchester United",
+            "away_team_id": "360",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 2.4,
+              "away": 2.75,
+              "draw": 3.75
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Sunderland",
+              "opponent_id": "366",
+              "home_or_away": "home",
+              "date": "Sun, Dec 6",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878748/sunderland-newcastle-united",
+              "game_id": "401878748"
+            },
+            "match_id": "401879217",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-united"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -41390,7 +41950,7 @@
               "opponent": "Manchester United",
               "opponent_id": "360",
               "home_or_away": "home",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-united",
               "game_id": "401879217"
@@ -44164,10 +44724,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 41,
-      "scraped_at": "2026-12-02T15:07:46.832623",
+      "total_matches": 42,
+      "scraped_at": "2026-12-03T17:21:39.405133",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Hull City",
+            "home_team_id": "306",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+            "home_score": 1,
+            "away_team": "Nottingham Forest",
+            "away_team_id": "393",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "N",
+            "odds": {
+              "home": 4.4,
+              "away": 1.8,
+              "draw": 3.7
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Brighton Hove Albion",
+              "opponent_id": "331",
+              "home_or_away": "home",
+              "date": "Sat, Dec 5",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878747/brighton-hove-albion-nottingham-forest",
+              "game_id": "401878747"
+            },
+            "match_id": "401879220",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city"
+          },
           {
             "date": "2026-11-27",
             "season": "2026/2027",
@@ -44200,7 +44800,7 @@
               "opponent": "Hull City",
               "opponent_id": "306",
               "home_or_away": "away",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city",
               "game_id": "401879220"
@@ -46669,10 +47269,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 50,
-      "scraped_at": "2026-12-02T15:07:53.776691",
+      "total_matches": 51,
+      "scraped_at": "2026-12-03T17:21:45.596108",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-02",
+            "season": "2026/2027",
+            "matchday": 13,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Liverpool",
+            "home_team_id": "364",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+            "home_score": 2,
+            "away_team": "Sunderland",
+            "away_team_id": "366",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 1.31,
+              "away": 9.5,
+              "draw": 5.5
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 14,
+              "round": null,
+              "opponent": "Newcastle United",
+              "opponent_id": "361",
+              "home_or_away": "away",
+              "date": "Sun, Dec 6",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878748/sunderland-newcastle-united",
+              "game_id": "401878748"
+            },
+            "match_id": "401879219",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool"
+          },
           {
             "date": "2026-11-29",
             "season": "2026/2027",
@@ -46705,7 +47345,7 @@
               "opponent": "Liverpool",
               "opponent_id": "364",
               "home_or_away": "away",
-              "date": "Wed, Dec 2",
+              "date": "2026-12-02",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool",
               "game_id": "401879219"
@@ -48859,7 +49499,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-02T15:08:00.146680",
+      "scraped_at": "2026-12-03T17:21:51.591449",
       "matches_by_season": {
         "2026/2027": [
           {

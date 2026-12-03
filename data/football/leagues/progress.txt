@@ -1,12 +1,12 @@
 {
   "all_teams_done": true,
-  "updated_at": "2026-12-02T15:08:00.196023",
+  "updated_at": "2026-12-03T17:21:51.635798",
   "teams": {
     "349": {
       "team_name": "AFC Bournemouth",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879228",
+      "last_match_id": "401879223",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -14,7 +14,7 @@
       "team_name": "Arsenal",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878753",
+      "last_match_id": "401878750",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -22,7 +22,7 @@
       "team_name": "Aston Villa",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878752",
+      "last_match_id": "401878751",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -30,7 +30,7 @@
       "team_name": "Brentford",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879226",
+      "last_match_id": "401878750",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -38,7 +38,7 @@
       "team_name": "Brighton & Hove Albion",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879231",
+      "last_match_id": "401879223",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -46,7 +46,7 @@
       "team_name": "Chelsea",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879225",
+      "last_match_id": "401879222",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -62,7 +62,7 @@
       "team_name": "Crystal Palace",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879230",
+      "last_match_id": "401879222",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -70,7 +70,7 @@
       "team_name": "Everton",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879229",
+      "last_match_id": "401878751",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -86,7 +86,7 @@
       "team_name": "Hull City",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879230",
+      "last_match_id": "401879220",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -102,7 +102,7 @@
       "team_name": "Leeds United",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879227",
+      "last_match_id": "401879218",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -110,7 +110,7 @@
       "team_name": "Liverpool",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879229",
+      "last_match_id": "401879219",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -118,7 +118,7 @@
       "team_name": "Manchester City",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878753",
+      "last_match_id": "401879218",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -126,7 +126,7 @@
       "team_name": "Manchester United",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879226",
+      "last_match_id": "401879217",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -134,7 +134,7 @@
       "team_name": "Newcastle United",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879231",
+      "last_match_id": "401879217",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -142,7 +142,7 @@
       "team_name": "Nottingham Forest",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879225",
+      "last_match_id": "401879220",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -150,7 +150,7 @@
       "team_name": "Sunderland",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879224",
+      "last_match_id": "401879219",
       "done": true,
       "remaining_new_matches": 0
     },
