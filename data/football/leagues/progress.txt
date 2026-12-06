@@ -1,6 +1,6 @@
 {
   "all_teams_done": true,
-  "updated_at": "2026-12-06T11:45:22.249839",
+  "updated_at": "2026-12-06T20:17:32.447922",
   "teams": {
     "349": {
       "team_name": "AFC Bournemouth",
@@ -14,7 +14,7 @@
       "team_name": "Arsenal",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878750",
+      "last_match_id": "401879209",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -70,7 +70,7 @@
       "team_name": "Everton",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878751",
+      "last_match_id": "401879212",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -78,7 +78,7 @@
       "team_name": "Fulham",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878749",
+      "last_match_id": "401879212",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -134,7 +134,7 @@
       "team_name": "Newcastle United",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879217",
+      "last_match_id": "401878748",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -150,7 +150,7 @@
       "team_name": "Sunderland",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879219",
+      "last_match_id": "401878748",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -158,7 +158,7 @@
       "team_name": "Tottenham Hotspur",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878749",
+      "last_match_id": "401879209",
       "done": true,
       "remaining_new_matches": 0
     }
