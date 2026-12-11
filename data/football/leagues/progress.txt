@@ -1,12 +1,12 @@
 {
   "all_teams_done": true,
-  "updated_at": "2026-12-10T09:26:12.627196",
+  "updated_at": "2026-12-11T05:45:14.389390",
   "teams": {
     "349": {
       "team_name": "AFC Bournemouth",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879216",
+      "last_match_id": "401915488",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -38,7 +38,7 @@
       "team_name": "Brighton & Hove Albion",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878747",
+      "last_match_id": "401915732",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -62,7 +62,7 @@
       "team_name": "Crystal Palace",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879215",
+      "last_match_id": "401915496",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -150,7 +150,7 @@
       "team_name": "Sunderland",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878748",
+      "last_match_id": "401915493",
       "done": true,
       "remaining_new_matches": 0
     },
