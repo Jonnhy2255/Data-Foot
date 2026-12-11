@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-11T05:45:14.334403",
+  "scraped_at": "2026-12-11T23:13:15.280742",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -16,7 +16,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-11T05:43:09.287150",
+      "scraped_at": "2026-12-11T23:11:26.283175",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -38,9 +38,9 @@
             "penalty_winner": null,
             "team_result": "D",
             "odds": {
-              "home": 1.43,
-              "away": 7.0,
-              "draw": 4.8
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -2913,7 +2913,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-11T05:43:15.930480",
+      "scraped_at": "2026-12-11T23:11:31.771223",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -5791,7 +5791,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 52,
-      "scraped_at": "2026-12-11T05:43:22.526325",
+      "scraped_at": "2026-12-11T23:11:37.551696",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -8832,7 +8832,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-11T05:43:29.007502",
+      "scraped_at": "2026-12-11T23:11:43.498035",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -11446,7 +11446,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 52,
-      "scraped_at": "2026-12-11T05:43:35.762924",
+      "scraped_at": "2026-12-11T23:11:49.291860",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -11468,9 +11468,9 @@
             "penalty_winner": null,
             "team_result": "N",
             "odds": {
-              "home": 1.43,
-              "away": 7.5,
-              "draw": 4.8
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -14431,7 +14431,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-11T05:43:44.504594",
+      "scraped_at": "2026-12-11T23:11:55.234728",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -17028,7 +17028,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-11T05:43:50.517991",
+      "scraped_at": "2026-12-11T23:12:00.796355",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -19000,7 +19000,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-11T05:43:57.024332",
+      "scraped_at": "2026-12-11T23:12:06.641995",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -19022,9 +19022,9 @@
             "penalty_winner": null,
             "team_result": "N",
             "odds": {
-              "home": 3.9,
-              "away": 1.91,
-              "draw": 3.75
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -21934,7 +21934,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-11T05:44:03.513195",
+      "scraped_at": "2026-12-11T23:12:12.223663",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -24654,7 +24654,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-11T05:44:10.003118",
+      "scraped_at": "2026-12-11T23:12:17.859370",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -27423,7 +27423,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-11T05:44:16.712688",
+      "scraped_at": "2026-12-11T23:12:23.922691",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -29355,7 +29355,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-11T05:44:23.085564",
+      "scraped_at": "2026-12-11T23:12:29.659936",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -32020,7 +32020,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-11T05:44:29.600717",
+      "scraped_at": "2026-12-11T23:12:35.327096",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -34161,7 +34161,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-11T05:44:36.268166",
+      "scraped_at": "2026-12-11T23:12:40.828049",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -37055,7 +37055,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 51,
-      "scraped_at": "2026-12-11T05:44:42.508291",
+      "scraped_at": "2026-12-11T23:12:46.587867",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -39933,7 +39933,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-11T05:44:48.894565",
+      "scraped_at": "2026-12-11T23:12:52.201644",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -42875,7 +42875,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-11T05:44:55.157332",
+      "scraped_at": "2026-12-11T23:12:58.134126",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -45765,7 +45765,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 43,
-      "scraped_at": "2026-12-11T05:45:01.647428",
+      "scraped_at": "2026-12-11T23:13:03.956939",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -48350,7 +48350,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-11T05:45:08.043855",
+      "scraped_at": "2026-12-11T23:13:09.499761",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -48372,9 +48372,9 @@
             "penalty_winner": null,
             "team_result": "D",
             "odds": {
-              "home": 1.91,
-              "away": 4.2,
-              "draw": 3.55
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -50659,7 +50659,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-11T05:45:14.334247",
+      "scraped_at": "2026-12-11T23:13:15.280611",
       "matches_by_season": {
         "2026/2027": [
           {
