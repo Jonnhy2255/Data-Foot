@@ -1,6 +1,6 @@
 {
   "all_teams_done": true,
-  "updated_at": "2026-12-11T23:13:15.318048",
+  "updated_at": "2026-12-12T14:23:36.042255",
   "teams": {
     "349": {
       "team_name": "AFC Bournemouth",
