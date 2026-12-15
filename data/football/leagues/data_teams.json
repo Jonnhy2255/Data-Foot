@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-14T13:27:15.850627",
+  "scraped_at": "2026-12-15T12:02:57.863657",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -16,7 +16,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 51,
-      "scraped_at": "2026-12-14T13:25:19.452940",
+      "scraped_at": "2026-12-15T12:01:11.035326",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -2953,7 +2953,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-14T13:25:25.750548",
+      "scraped_at": "2026-12-15T12:01:16.949439",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -5871,7 +5871,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-14T13:25:31.729137",
+      "scraped_at": "2026-12-15T12:01:23.207131",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -8952,7 +8952,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-14T13:25:38.236359",
+      "scraped_at": "2026-12-15T12:01:28.882923",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -11606,7 +11606,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-14T13:25:44.413584",
+      "scraped_at": "2026-12-15T12:01:34.396590",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -14631,7 +14631,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-14T13:25:50.232214",
+      "scraped_at": "2026-12-15T12:01:40.066758",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -17268,7 +17268,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-14T13:25:57.071357",
+      "scraped_at": "2026-12-15T12:01:45.752071",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -19280,7 +19280,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-14T13:26:03.419958",
+      "scraped_at": "2026-12-15T12:01:51.574683",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -22254,7 +22254,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-14T13:26:09.410156",
+      "scraped_at": "2026-12-15T12:01:57.192003",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -25014,7 +25014,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-14T13:26:15.448170",
+      "scraped_at": "2026-12-15T12:02:02.855747",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -27822,10 +27822,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 44,
-      "scraped_at": "2026-12-14T13:26:21.266140",
+      "total_matches": 45,
+      "scraped_at": "2026-12-15T12:02:08.255672",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-14",
+            "season": "2026/2027",
+            "matchday": 15,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Hull City",
+            "home_team_id": "306",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+            "home_score": 2,
+            "away_team": "Tottenham Hotspur",
+            "away_team_id": "367",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 4.8,
+              "away": 1.77,
+              "draw": 3.65
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 16,
+              "round": null,
+              "opponent": "Manchester City",
+              "opponent_id": "382",
+              "home_or_away": "away",
+              "date": "Sat, Dec 19",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879199/hull-city-manchester-city",
+              "game_id": "401879199"
+            },
+            "match_id": "401879205",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-hull-city"
+          },
           {
             "date": "2026-12-05",
             "season": "2026/2027",
@@ -27858,7 +27898,7 @@
               "opponent": "Tottenham Hotspur",
               "opponent_id": "367",
               "home_or_away": "home",
-              "date": "Mon, Dec 14",
+              "date": "2026-12-14",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-hull-city",
               "game_id": "401879205"
@@ -29755,7 +29795,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-14T13:26:27.239339",
+      "scraped_at": "2026-12-15T12:02:14.002384",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -32460,7 +32500,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-14T13:26:33.161003",
+      "scraped_at": "2026-12-15T12:02:19.422292",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -34641,7 +34681,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-14T13:26:38.806850",
+      "scraped_at": "2026-12-15T12:02:24.605096",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -37575,7 +37615,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 52,
-      "scraped_at": "2026-12-14T13:26:45.310560",
+      "scraped_at": "2026-12-15T12:02:30.161482",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -40493,7 +40533,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-14T13:26:51.521770",
+      "scraped_at": "2026-12-15T12:02:35.605850",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -43475,7 +43515,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-14T13:26:57.347943",
+      "scraped_at": "2026-12-15T12:02:41.147317",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -46405,7 +46445,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-14T13:27:03.437193",
+      "scraped_at": "2026-12-15T12:02:46.700382",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -49030,7 +49070,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-14T13:27:09.456899",
+      "scraped_at": "2026-12-15T12:02:52.306527",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -51378,10 +51418,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 47,
-      "scraped_at": "2026-12-14T13:27:15.850454",
+      "total_matches": 48,
+      "scraped_at": "2026-12-15T12:02:57.863503",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-14",
+            "season": "2026/2027",
+            "matchday": 15,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Hull City",
+            "home_team_id": "306",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+            "home_score": 2,
+            "away_team": "Tottenham Hotspur",
+            "away_team_id": "367",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 4.8,
+              "away": 1.77,
+              "draw": 3.65
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 16,
+              "round": null,
+              "opponent": "Liverpool",
+              "opponent_id": "364",
+              "home_or_away": "away",
+              "date": "Sat, Dec 19",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879200/tottenham-hotspur-liverpool",
+              "game_id": "401879200"
+            },
+            "match_id": "401879205",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-hull-city"
+          },
           {
             "date": "2026-12-06",
             "season": "2026/2027",
@@ -51414,7 +51494,7 @@
               "opponent": "Hull City",
               "opponent_id": "306",
               "home_or_away": "away",
-              "date": "Mon, Dec 14",
+              "date": "2026-12-14",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-hull-city",
               "game_id": "401879205"
