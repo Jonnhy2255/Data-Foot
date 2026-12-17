@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-16T17:02:53.675494",
+  "scraped_at": "2026-12-17T00:01:45.370863",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -15,10 +15,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 51,
-      "scraped_at": "2026-12-16T17:01:01.322090",
+      "total_matches": 52,
+      "scraped_at": "2026-12-16T23:59:52.714067",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-16",
+            "season": "2026/2027",
+            "matchday": null,
+            "round": null,
+            "competition": "English Carabao Cup",
+            "home_team": "Liverpool",
+            "home_team_id": "364",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+            "home_score": 4,
+            "away_team": "AFC Bournemouth",
+            "away_team_id": "349",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+            "away_score": 2,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 2.05,
+              "away": 3.1,
+              "draw": 3.75
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 16,
+              "round": null,
+              "opponent": "Coventry City",
+              "opponent_id": "388",
+              "home_or_away": "home",
+              "date": "Sat, Dec 19",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878740/coventry-city-afc-bournemouth",
+              "game_id": "401878740"
+            },
+            "match_id": "401932187",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401932187/afc-bournemouth-liverpool"
+          },
           {
             "date": "2026-12-13",
             "season": "2026/2027",
@@ -51,7 +91,7 @@
               "opponent": "Liverpool",
               "opponent_id": "364",
               "home_or_away": "away",
-              "date": "Wed, Dec 16",
+              "date": "2026-12-16",
               "competition": "English Carabao Cup",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401932187/afc-bournemouth-liverpool",
               "game_id": "401932187"
@@ -2953,7 +2993,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-16T17:01:07.170283",
+      "scraped_at": "2026-12-16T23:59:58.570571",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -5871,7 +5911,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-16T17:01:13.208610",
+      "scraped_at": "2026-12-17T00:00:04.937662",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -8952,7 +8992,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-16T17:01:19.154188",
+      "scraped_at": "2026-12-17T00:00:11.152828",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -11606,7 +11646,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-16T17:01:25.073227",
+      "scraped_at": "2026-12-17T00:00:17.249651",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -14631,7 +14671,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-16T17:01:30.839293",
+      "scraped_at": "2026-12-17T00:00:22.909764",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -17268,7 +17308,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-16T17:01:37.136945",
+      "scraped_at": "2026-12-17T00:00:28.964766",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -19279,10 +19319,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 54,
-      "scraped_at": "2026-12-16T17:01:42.998288",
+      "total_matches": 55,
+      "scraped_at": "2026-12-17T00:00:35.038037",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-16",
+            "season": "2026/2027",
+            "matchday": null,
+            "round": null,
+            "competition": "English Carabao Cup",
+            "home_team": "Crystal Palace",
+            "home_team_id": "384",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+            "home_score": 1,
+            "away_team": "Sunderland",
+            "away_team_id": "366",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 2.1,
+              "away": 3.25,
+              "draw": 3.35
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 16,
+              "round": null,
+              "opponent": "Sunderland",
+              "opponent_id": "366",
+              "home_or_away": "away",
+              "date": "Sun, Dec 20",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878738/crystal-palace-sunderland",
+              "game_id": "401878738"
+            },
+            "match_id": "401932163",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401932163/sunderland-crystal-palace"
+          },
           {
             "date": "2026-12-13",
             "season": "2026/2027",
@@ -19315,7 +19395,7 @@
               "opponent": "Sunderland",
               "opponent_id": "366",
               "home_or_away": "home",
-              "date": "Wed, Dec 16",
+              "date": "2026-12-16",
               "competition": "English Carabao Cup",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401932163/sunderland-crystal-palace",
               "game_id": "401932163"
@@ -22254,7 +22334,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-16T17:01:48.631920",
+      "scraped_at": "2026-12-17T00:00:41.019504",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -25014,7 +25094,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-16T17:01:54.498030",
+      "scraped_at": "2026-12-17T00:00:46.991600",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -27823,7 +27903,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-16T17:02:00.385177",
+      "scraped_at": "2026-12-17T00:00:52.899374",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -29795,7 +29875,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-16T17:02:06.445524",
+      "scraped_at": "2026-12-17T00:00:58.867186",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -32500,7 +32580,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-16T17:02:12.373930",
+      "scraped_at": "2026-12-17T00:01:04.674456",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -34680,10 +34760,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 55,
-      "scraped_at": "2026-12-16T17:02:18.027856",
+      "total_matches": 56,
+      "scraped_at": "2026-12-17T00:01:10.536576",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-16",
+            "season": "2026/2027",
+            "matchday": null,
+            "round": null,
+            "competition": "English Carabao Cup",
+            "home_team": "Liverpool",
+            "home_team_id": "364",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+            "home_score": 4,
+            "away_team": "AFC Bournemouth",
+            "away_team_id": "349",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+            "away_score": 2,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 2.05,
+              "away": 3.1,
+              "draw": 3.75
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 16,
+              "round": null,
+              "opponent": "Tottenham Hotspur",
+              "opponent_id": "367",
+              "home_or_away": "home",
+              "date": "Sat, Dec 19",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879200/tottenham-hotspur-liverpool",
+              "game_id": "401879200"
+            },
+            "match_id": "401932187",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401932187/afc-bournemouth-liverpool"
+          },
           {
             "date": "2026-12-12",
             "season": "2026/2027",
@@ -34716,7 +34836,7 @@
               "opponent": "AFC Bournemouth",
               "opponent_id": "349",
               "home_or_away": "home",
-              "date": "Wed, Dec 16",
+              "date": "2026-12-16",
               "competition": "English Carabao Cup",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401932187/afc-bournemouth-liverpool",
               "game_id": "401932187"
@@ -37615,7 +37735,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-16T17:02:23.820976",
+      "scraped_at": "2026-12-17T00:01:16.160521",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -40573,7 +40693,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-16T17:02:29.683627",
+      "scraped_at": "2026-12-17T00:01:22.085674",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -43555,7 +43675,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-16T17:02:35.626351",
+      "scraped_at": "2026-12-17T00:01:27.902339",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -46485,7 +46605,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-16T17:02:41.557395",
+      "scraped_at": "2026-12-17T00:01:33.808498",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -49109,10 +49229,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 54,
-      "scraped_at": "2026-12-16T17:02:47.712597",
+      "total_matches": 55,
+      "scraped_at": "2026-12-17T00:01:39.646299",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-16",
+            "season": "2026/2027",
+            "matchday": null,
+            "round": null,
+            "competition": "English Carabao Cup",
+            "home_team": "Crystal Palace",
+            "home_team_id": "384",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+            "home_score": 1,
+            "away_team": "Sunderland",
+            "away_team_id": "366",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+            "away_score": 0,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 2.1,
+              "away": 3.25,
+              "draw": 3.35
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 16,
+              "round": null,
+              "opponent": "Crystal Palace",
+              "opponent_id": "384",
+              "home_or_away": "home",
+              "date": "Sun, Dec 20",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878738/crystal-palace-sunderland",
+              "game_id": "401878738"
+            },
+            "match_id": "401932163",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401932163/sunderland-crystal-palace"
+          },
           {
             "date": "2026-12-13",
             "season": "2026/2027",
@@ -49145,7 +49305,7 @@
               "opponent": "Crystal Palace",
               "opponent_id": "384",
               "home_or_away": "away",
-              "date": "Wed, Dec 16",
+              "date": "2026-12-16",
               "competition": "English Carabao Cup",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401932163/sunderland-crystal-palace",
               "game_id": "401932163"
@@ -51459,7 +51619,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-16T17:02:53.675337",
+      "scraped_at": "2026-12-17T00:01:45.370648",
       "matches_by_season": {
         "2026/2027": [
           {
