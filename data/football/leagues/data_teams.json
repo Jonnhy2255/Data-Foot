@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-17T19:46:23.884814",
+  "scraped_at": "2026-12-18T00:28:21.774491",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -16,7 +16,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 52,
-      "scraped_at": "2026-12-17T19:44:20.655567",
+      "scraped_at": "2026-12-18T00:26:32.935141",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -2993,7 +2993,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-17T19:44:27.344140",
+      "scraped_at": "2026-12-18T00:26:39.030388",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -5911,7 +5911,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-17T19:44:33.981631",
+      "scraped_at": "2026-12-18T00:26:45.411155",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -8992,7 +8992,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-17T19:44:40.409024",
+      "scraped_at": "2026-12-18T00:26:51.085466",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -11645,10 +11645,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 53,
-      "scraped_at": "2026-12-17T19:44:46.520882",
+      "total_matches": 54,
+      "scraped_at": "2026-12-18T00:26:56.676880",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-17",
+            "season": "2026/2027",
+            "matchday": null,
+            "round": null,
+            "competition": "UEFA Conference League",
+            "home_team": "Panathinaikos",
+            "home_team_id": "443",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+            "home_score": 1,
+            "away_team": "Brighton Hove Albion",
+            "away_team_id": "331",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+            "away_score": 1,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "N",
+            "odds": {
+              "home": 4.3,
+              "away": 1.8,
+              "draw": 3.9
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 16,
+              "round": null,
+              "opponent": "Ipswich Town",
+              "opponent_id": "373",
+              "home_or_away": "home",
+              "date": "Sun, Dec 20",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878739/ipswich-town-brighton-hove-albion",
+              "game_id": "401878739"
+            },
+            "match_id": "401915616",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401915616/brighton-hove-albion-panathinaikos"
+          },
           {
             "date": "2026-12-13",
             "season": "2026/2027",
@@ -11681,7 +11721,7 @@
               "opponent": "Panathinaikos",
               "opponent_id": "443",
               "home_or_away": "away",
-              "date": "Thu, Dec 17",
+              "date": "2026-12-17",
               "competition": "UEFA Conference League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401915616/brighton-hove-albion-panathinaikos",
               "game_id": "401915616"
@@ -14671,7 +14711,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-17T19:44:53.117401",
+      "scraped_at": "2026-12-18T00:27:02.227718",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -17308,7 +17348,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-17T19:44:59.682124",
+      "scraped_at": "2026-12-18T00:27:07.798685",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -19320,7 +19360,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-17T19:45:06.295368",
+      "scraped_at": "2026-12-18T00:27:13.451253",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -22333,10 +22373,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 47,
-      "scraped_at": "2026-12-17T19:45:12.686018",
+      "total_matches": 48,
+      "scraped_at": "2026-12-18T00:27:19.210911",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-17",
+            "season": "2026/2027",
+            "matchday": null,
+            "round": null,
+            "competition": "English Carabao Cup",
+            "home_team": "Fleetwood Town",
+            "home_team_id": "3891",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
+            "home_score": 0,
+            "away_team": "Everton",
+            "away_team_id": "368",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+            "away_score": 4,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 11.0,
+              "away": 1.22,
+              "draw": 6.0
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 16,
+              "round": null,
+              "opponent": "Nottingham Forest",
+              "opponent_id": "393",
+              "home_or_away": "away",
+              "date": "Sun, Dec 20",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879198/everton-nottingham-forest",
+              "game_id": "401879198"
+            },
+            "match_id": "401932186",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401932186/everton-fleetwood-town"
+          },
           {
             "date": "2026-12-13",
             "season": "2026/2027",
@@ -22369,7 +22449,7 @@
               "opponent": "Fleetwood Town",
               "opponent_id": "3891",
               "home_or_away": "away",
-              "date": "Thu, Dec 17",
+              "date": "2026-12-17",
               "competition": "English Carabao Cup",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401932186/everton-fleetwood-town",
               "game_id": "401932186"
@@ -25094,7 +25174,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-17T19:45:18.917643",
+      "scraped_at": "2026-12-18T00:27:25.055537",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -27903,7 +27983,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-17T19:45:25.411412",
+      "scraped_at": "2026-12-18T00:27:30.752016",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -29875,7 +29955,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-17T19:45:32.043626",
+      "scraped_at": "2026-12-18T00:27:36.375656",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -32580,7 +32660,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-17T19:45:38.642292",
+      "scraped_at": "2026-12-18T00:27:41.946052",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -34761,7 +34841,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 56,
-      "scraped_at": "2026-12-17T19:45:45.088651",
+      "scraped_at": "2026-12-18T00:27:47.641212",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -37735,7 +37815,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-17T19:45:51.541505",
+      "scraped_at": "2026-12-18T00:27:53.594306",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -40693,7 +40773,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-17T19:45:57.873358",
+      "scraped_at": "2026-12-18T00:27:59.440595",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -43675,7 +43755,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-17T19:46:04.248749",
+      "scraped_at": "2026-12-18T00:28:05.022497",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -46605,7 +46685,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 44,
-      "scraped_at": "2026-12-17T19:46:10.958789",
+      "scraped_at": "2026-12-18T00:28:10.641810",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -49230,7 +49310,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-17T19:46:17.551813",
+      "scraped_at": "2026-12-18T00:28:16.264591",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -51619,7 +51699,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-17T19:46:23.884641",
+      "scraped_at": "2026-12-18T00:28:21.774332",
       "matches_by_season": {
         "2026/2027": [
           {
