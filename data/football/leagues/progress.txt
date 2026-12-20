@@ -1,6 +1,6 @@
 {
   "all_teams_done": true,
-  "updated_at": "2026-12-20T11:59:17.486919",
+  "updated_at": "2026-12-20T17:12:18.904696",
   "teams": {
     "349": {
       "team_name": "AFC Bournemouth",
@@ -38,7 +38,7 @@
       "team_name": "Brighton & Hove Albion",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401915616",
+      "last_match_id": "401878739",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -62,7 +62,7 @@
       "team_name": "Crystal Palace",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401932163",
+      "last_match_id": "401878738",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -70,7 +70,7 @@
       "team_name": "Everton",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401932186",
+      "last_match_id": "401879198",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -94,7 +94,7 @@
       "team_name": "Ipswich Town",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878744",
+      "last_match_id": "401878739",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -142,7 +142,7 @@
       "team_name": "Nottingham Forest",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878741",
+      "last_match_id": "401879198",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -150,7 +150,7 @@
       "team_name": "Sunderland",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401932163",
+      "last_match_id": "401878738",
       "done": true,
       "remaining_new_matches": 0
     },
