@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-21T14:49:35.920469",
+  "scraped_at": "2026-12-21T22:35:39.618053",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -16,7 +16,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 53,
-      "scraped_at": "2026-12-21T14:47:49.492126",
+      "scraped_at": "2026-12-21T22:33:53.851052",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -3033,7 +3033,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-21T14:47:55.459554",
+      "scraped_at": "2026-12-21T22:33:59.512639",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -5990,10 +5990,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 53,
-      "scraped_at": "2026-12-21T14:48:01.284334",
+      "total_matches": 54,
+      "scraped_at": "2026-12-21T22:34:04.977245",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-21",
+            "season": "2026/2027",
+            "matchday": 16,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Chelsea",
+            "home_team_id": "363",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+            "home_score": 0,
+            "away_team": "Aston Villa",
+            "away_team_id": "362",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+            "away_score": 2,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 2.05,
+              "away": 3.5,
+              "draw": 3.75
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 17,
+              "round": null,
+              "opponent": "Leeds United",
+              "opponent_id": "357",
+              "home_or_away": "home",
+              "date": "Sat, Dec 26",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878737/leeds-united-aston-villa",
+              "game_id": "401878737"
+            },
+            "match_id": "401879202",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea"
+          },
           {
             "date": "2026-12-13",
             "season": "2026/2027",
@@ -6026,7 +6066,7 @@
               "opponent": "Chelsea",
               "opponent_id": "363",
               "home_or_away": "away",
-              "date": "Mon, Dec 21",
+              "date": "2026-12-21",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea",
               "game_id": "401879202"
@@ -9072,7 +9112,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-21T14:48:06.936614",
+      "scraped_at": "2026-12-21T22:34:10.615582",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -11766,7 +11806,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-21T14:48:12.460112",
+      "scraped_at": "2026-12-21T22:34:16.482744",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -14870,10 +14910,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 48,
-      "scraped_at": "2026-12-21T14:48:17.901518",
+      "total_matches": 49,
+      "scraped_at": "2026-12-21T22:34:21.991234",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-21",
+            "season": "2026/2027",
+            "matchday": 16,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Chelsea",
+            "home_team_id": "363",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+            "home_score": 0,
+            "away_team": "Aston Villa",
+            "away_team_id": "362",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+            "away_score": 2,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 2.05,
+              "away": 3.5,
+              "draw": 3.75
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 17,
+              "round": null,
+              "opponent": "Coventry City",
+              "opponent_id": "388",
+              "home_or_away": "away",
+              "date": "Sun, Dec 27",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878736/chelsea-coventry-city",
+              "game_id": "401878736"
+            },
+            "match_id": "401879202",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea"
+          },
           {
             "date": "2026-12-12",
             "season": "2026/2027",
@@ -14906,7 +14986,7 @@
               "opponent": "Aston Villa",
               "opponent_id": "362",
               "home_or_away": "home",
-              "date": "Mon, Dec 21",
+              "date": "2026-12-21",
               "competition": "English Premier League",
               "match_url": "https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea",
               "game_id": "401879202"
@@ -17508,7 +17588,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-21T14:48:23.400194",
+      "scraped_at": "2026-12-21T22:34:27.607875",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -19560,7 +19640,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 56,
-      "scraped_at": "2026-12-21T14:48:28.861046",
+      "scraped_at": "2026-12-21T22:34:33.132777",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -22614,7 +22694,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-21T14:48:34.349820",
+      "scraped_at": "2026-12-21T22:34:38.752766",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -25454,7 +25534,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-21T14:48:39.751277",
+      "scraped_at": "2026-12-21T22:34:44.544485",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -28303,7 +28383,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-21T14:48:45.359008",
+      "scraped_at": "2026-12-21T22:34:50.086423",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -30315,7 +30395,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-21T14:48:50.959283",
+      "scraped_at": "2026-12-21T22:34:55.526940",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -33060,7 +33140,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-21T14:48:56.532188",
+      "scraped_at": "2026-12-21T22:35:01.004359",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -35281,7 +35361,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 57,
-      "scraped_at": "2026-12-21T14:49:02.167046",
+      "scraped_at": "2026-12-21T22:35:06.505587",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -38295,7 +38375,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-21T14:49:07.841544",
+      "scraped_at": "2026-12-21T22:35:12.130252",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -41293,7 +41373,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-21T14:49:13.521563",
+      "scraped_at": "2026-12-21T22:35:17.602343",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -44315,7 +44395,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-21T14:49:19.192624",
+      "scraped_at": "2026-12-21T22:35:23.081398",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -47285,7 +47365,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-21T14:49:24.874052",
+      "scraped_at": "2026-12-21T22:35:28.624524",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -49950,7 +50030,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 56,
-      "scraped_at": "2026-12-21T14:49:30.413160",
+      "scraped_at": "2026-12-21T22:35:34.173161",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -52379,7 +52459,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-21T14:49:35.920300",
+      "scraped_at": "2026-12-21T22:35:39.617881",
       "matches_by_season": {
         "2026/2027": [
           {
