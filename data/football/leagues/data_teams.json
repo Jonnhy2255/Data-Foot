@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-26T21:42:44.312638",
+  "scraped_at": "2026-12-27T05:09:24.307266",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -16,7 +16,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 54,
-      "scraped_at": "2026-12-26T21:40:47.675501",
+      "scraped_at": "2026-12-27T05:07:30.424403",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -3073,7 +3073,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-26T21:40:53.765927",
+      "scraped_at": "2026-12-27T05:07:36.325237",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -6031,7 +6031,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-26T21:40:59.888316",
+      "scraped_at": "2026-12-27T05:07:42.244742",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -9192,7 +9192,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-26T21:41:06.071890",
+      "scraped_at": "2026-12-27T05:07:48.336529",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -11926,7 +11926,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 56,
-      "scraped_at": "2026-12-26T21:41:12.116870",
+      "scraped_at": "2026-12-27T05:07:54.268151",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -15071,7 +15071,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-26T21:41:17.938571",
+      "scraped_at": "2026-12-27T05:08:00.168147",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -17748,7 +17748,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 46,
-      "scraped_at": "2026-12-26T21:41:23.771339",
+      "scraped_at": "2026-12-27T05:08:06.022102",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -19800,7 +19800,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 56,
-      "scraped_at": "2026-12-26T21:41:29.658724",
+      "scraped_at": "2026-12-27T05:08:11.983898",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -22854,7 +22854,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-26T21:41:35.696923",
+      "scraped_at": "2026-12-27T05:08:17.990044",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -25734,7 +25734,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-26T21:41:42.242126",
+      "scraped_at": "2026-12-27T05:08:23.934821",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -28623,7 +28623,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-26T21:41:48.328903",
+      "scraped_at": "2026-12-27T05:08:29.815332",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -28645,9 +28645,9 @@
             "penalty_winner": null,
             "team_result": "N",
             "odds": {
-              "home": 5.25,
-              "away": 1.61,
-              "draw": 4.4
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -30675,7 +30675,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-26T21:41:54.362489",
+      "scraped_at": "2026-12-27T05:08:36.013033",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -33460,7 +33460,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 51,
-      "scraped_at": "2026-12-26T21:42:00.116852",
+      "scraped_at": "2026-12-27T05:08:41.797348",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -35721,7 +35721,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 58,
-      "scraped_at": "2026-12-26T21:42:05.883847",
+      "scraped_at": "2026-12-27T05:08:47.646114",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -35743,9 +35743,9 @@
             "penalty_winner": null,
             "team_result": "N",
             "odds": {
-              "home": 5.25,
-              "away": 1.61,
-              "draw": 4.4
+              "home": null,
+              "away": null,
+              "draw": null
             },
             "has_full_stats": false,
             "stats": {},
@@ -38774,10 +38774,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 54,
-      "scraped_at": "2026-12-26T21:42:12.883227",
+      "total_matches": 55,
+      "scraped_at": "2026-12-27T05:08:54.036784",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-26",
+            "season": "2026/2027",
+            "matchday": 17,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Newcastle United",
+            "home_team_id": "361",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+            "home_score": 1,
+            "away_team": "Manchester City",
+            "away_team_id": "382",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+            "away_score": 2,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "V",
+            "odds": {
+              "home": 3.8,
+              "away": 1.91,
+              "draw": 3.8
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 18,
+              "round": null,
+              "opponent": "Everton",
+              "opponent_id": "368",
+              "home_or_away": "away",
+              "date": "Tue, Dec 29",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879192/manchester-city-everton",
+              "game_id": "401879192"
+            },
+            "match_id": "401878732",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united"
+          },
           {
             "date": "2026-12-19",
             "season": "2026/2027",
@@ -38810,9 +38850,9 @@
               "opponent": "Newcastle United",
               "opponent_id": "361",
               "home_or_away": "away",
-              "date": "Sat, Dec 26",
+              "date": "2026-12-26",
               "competition": "English Premier League",
-              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878732",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united",
               "game_id": "401878732"
             },
             "match_id": "401879199",
@@ -41773,7 +41813,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-26T21:42:19.023297",
+      "scraped_at": "2026-12-27T05:09:00.236071",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -44794,10 +44834,50 @@
       "league_id": "eng.1",
       "league_name": "England_Premier_League",
       "country": "England",
-      "total_matches": 50,
-      "scraped_at": "2026-12-26T21:42:25.974896",
+      "total_matches": 51,
+      "scraped_at": "2026-12-27T05:09:06.514876",
       "matches_by_season": {
         "2026/2027": [
+          {
+            "date": "2026-12-26",
+            "season": "2026/2027",
+            "matchday": 17,
+            "round": null,
+            "competition": "English Premier League",
+            "home_team": "Newcastle United",
+            "home_team_id": "361",
+            "home_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+            "home_score": 1,
+            "away_team": "Manchester City",
+            "away_team_id": "382",
+            "away_logo_url": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+            "away_score": 2,
+            "result": "FT",
+            "decided_by_penalties": false,
+            "penalty_winner": null,
+            "team_result": "D",
+            "odds": {
+              "home": 3.8,
+              "away": 1.91,
+              "draw": 3.8
+            },
+            "has_full_stats": false,
+            "stats": {},
+            "next_game": {
+              "context": "Premier League",
+              "matchday": 18,
+              "round": null,
+              "opponent": "Nottingham Forest",
+              "opponent_id": "393",
+              "home_or_away": "home",
+              "date": "Wed, Dec 30",
+              "competition": "English Premier League",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401879187/nottingham-forest-newcastle-united",
+              "game_id": "401879187"
+            },
+            "match_id": "401878732",
+            "match_url": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united"
+          },
           {
             "date": "2026-12-19",
             "season": "2026/2027",
@@ -44830,9 +44910,9 @@
               "opponent": "Manchester City",
               "opponent_id": "382",
               "home_or_away": "home",
-              "date": "Sat, Dec 26",
+              "date": "2026-12-26",
               "competition": "English Premier League",
-              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878732",
+              "match_url": "https://www.espn.com/soccer/match/_/gameId/401878732/manchester-city-newcastle-united",
               "game_id": "401878732"
             },
             "match_id": "401879203",
@@ -47765,7 +47845,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 45,
-      "scraped_at": "2026-12-26T21:42:32.295145",
+      "scraped_at": "2026-12-27T05:09:12.568501",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -50430,7 +50510,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 57,
-      "scraped_at": "2026-12-26T21:42:38.433487",
+      "scraped_at": "2026-12-27T05:09:18.651025",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -52899,7 +52979,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-26T21:42:44.312468",
+      "scraped_at": "2026-12-27T05:09:24.307088",
       "matches_by_season": {
         "2026/2027": [
           {
