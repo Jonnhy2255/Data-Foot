@@ -1,6 +1,6 @@
 {
   "all_teams_done": true,
-  "updated_at": "2026-12-29T17:09:28.053106",
+  "updated_at": "2026-12-29T23:27:05.922014",
   "teams": {
     "349": {
       "team_name": "AFC Bournemouth",
@@ -38,7 +38,7 @@
       "team_name": "Brighton & Hove Albion",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878734",
+      "last_match_id": "401879186",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -70,7 +70,7 @@
       "team_name": "Everton",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401879197",
+      "last_match_id": "401879192",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -86,7 +86,7 @@
       "team_name": "Hull City",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878733",
+      "last_match_id": "401879190",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -102,7 +102,7 @@
       "team_name": "Leeds United",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878737",
+      "last_match_id": "401879190",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -118,7 +118,7 @@
       "team_name": "Manchester City",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878732",
+      "last_match_id": "401879192",
       "done": true,
       "remaining_new_matches": 0
     },
@@ -158,7 +158,7 @@
       "team_name": "Tottenham Hotspur",
       "league_name": "England_Premier_League",
       "country": "England",
-      "last_match_id": "401878731",
+      "last_match_id": "401879186",
       "done": true,
       "remaining_new_matches": 0
     }
