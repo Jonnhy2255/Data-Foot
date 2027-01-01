@@ -6,7 +6,7 @@
     }
   ],
   "nb_teams": 20,
-  "scraped_at": "2026-12-31T21:25:36.832308",
+  "scraped_at": "2027-01-01T06:22:09.187769",
   "teams": [
     {
       "team_name": "AFC Bournemouth",
@@ -16,7 +16,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 55,
-      "scraped_at": "2026-12-31T21:23:20.057042",
+      "scraped_at": "2027-01-01T06:20:16.451392",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -3113,7 +3113,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 57,
-      "scraped_at": "2026-12-31T21:23:26.670459",
+      "scraped_at": "2027-01-01T06:20:22.151176",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -6151,7 +6151,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 56,
-      "scraped_at": "2026-12-31T21:23:34.263247",
+      "scraped_at": "2027-01-01T06:20:28.213360",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -9352,7 +9352,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 49,
-      "scraped_at": "2026-12-31T21:23:41.375437",
+      "scraped_at": "2027-01-01T06:20:34.366912",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -12126,7 +12126,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 57,
-      "scraped_at": "2026-12-31T21:23:48.432541",
+      "scraped_at": "2027-01-01T06:20:40.175699",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -15311,7 +15311,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 51,
-      "scraped_at": "2026-12-31T21:23:55.908461",
+      "scraped_at": "2027-01-01T06:20:45.864137",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -18068,7 +18068,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-31T21:24:03.385097",
+      "scraped_at": "2027-01-01T06:20:52.004316",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -20200,7 +20200,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 58,
-      "scraped_at": "2026-12-31T21:24:10.691653",
+      "scraped_at": "2027-01-01T06:20:57.602236",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -23334,7 +23334,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 51,
-      "scraped_at": "2026-12-31T21:24:17.234986",
+      "scraped_at": "2027-01-01T06:21:03.473910",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -26254,7 +26254,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 50,
-      "scraped_at": "2026-12-31T21:24:24.069902",
+      "scraped_at": "2027-01-01T06:21:09.873436",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -29183,7 +29183,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-31T21:24:31.461716",
+      "scraped_at": "2027-01-01T06:21:16.354755",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -31275,7 +31275,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 48,
-      "scraped_at": "2026-12-31T21:24:38.329581",
+      "scraped_at": "2027-01-01T06:21:22.127368",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -34100,7 +34100,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 52,
-      "scraped_at": "2026-12-31T21:24:47.062796",
+      "scraped_at": "2027-01-01T06:21:27.971056",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -36401,7 +36401,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 59,
-      "scraped_at": "2026-12-31T21:24:54.113223",
+      "scraped_at": "2027-01-01T06:21:33.714541",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -39495,7 +39495,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 56,
-      "scraped_at": "2026-12-31T21:25:01.296075",
+      "scraped_at": "2027-01-01T06:21:39.560712",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -42573,7 +42573,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 57,
-      "scraped_at": "2026-12-31T21:25:08.019035",
+      "scraped_at": "2027-01-01T06:21:45.462561",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -45675,7 +45675,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 52,
-      "scraped_at": "2026-12-31T21:25:15.019969",
+      "scraped_at": "2027-01-01T06:21:51.706418",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -48725,7 +48725,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 47,
-      "scraped_at": "2026-12-31T21:25:21.743271",
+      "scraped_at": "2027-01-01T06:21:57.725492",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -51470,7 +51470,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 58,
-      "scraped_at": "2026-12-31T21:25:29.902919",
+      "scraped_at": "2027-01-01T06:22:03.515293",
       "matches_by_season": {
         "2026/2027": [
           {
@@ -53979,7 +53979,7 @@
       "league_name": "England_Premier_League",
       "country": "England",
       "total_matches": 51,
-      "scraped_at": "2026-12-31T21:25:36.831957",
+      "scraped_at": "2027-01-01T06:22:09.187622",
       "matches_by_season": {
         "2026/2027": [
           {
